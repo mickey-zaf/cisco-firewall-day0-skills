@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*_extracted/
+*_important files/
+rn_cache/
