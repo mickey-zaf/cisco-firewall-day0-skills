@@ -59,7 +59,7 @@ Availability depends on platform, version and configuration.
 | HA / failover | `fover_trace.log`, `ngfwManager.log`, `Lina_troubleshoot` (`show failover`, `show failover history`) |
 | Cluster | `cluster_trace.log`, `ngfwManager.log`, `Lina_troubleshoot` (`show cluster info`, `show cluster history`) |
 | CPU / memory / performance | `top.log`, `CGroups.log` (out-of-memory), `iotop.log`, `Lina_troubleshoot` |
-| Disk space | `df -k.output`, `df -a.output`, the `ls -RAlsht ...` file listing, `lsof -n.output` (deleted files still open) |
+| Disk space | `df -k.output`, `df -a.output`, the `ls -RAlsht ...` file listing, `lsof +L1 +c0.output` (deleted files still open) |
 | Clock / NTP | `ntp.log`, `asa-ssp_ntp.log`, `date.output`, `hwclock -r.output` |
 | Interfaces / chassis (FXOS-based platforms) | `portmgr.out`, `svc_sam_portAG.log`, `svc_sam_dme.log`, `svc_sam_appAG.log`, `topout.log` |
 | Process failures | `process_stderr.log`, `process_stdout.log`, `messages` |
